@@ -1,0 +1,23 @@
+{
+  "id": "cerbai-et-al-2026-cayley-maximum-avoidance",
+  "revision": 3,
+  "problem_ids": [
+    "cerbai-et-al-2026-cayley-maximum-avoidance"
+  ],
+  "topic": "Maximum letter and pattern avoidance in Cayley permutations",
+  "title": "Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Counting blocks of deletions refines the counts of He and Schubr and recovers a counterexample to Cerbai, Claesson, Ernst and Golab’s Conjecture 8.8 (§8, p. 296). At length five, 1122 and 1112 have 135 and 137 avoiders of maximum three and 520 and 522 overall. Constant blocks and consecutive singleton ranks determine the exact occurrence distribution in hosts one letter longer than any nonempty pattern.",
+  "summary": "The pinned Lean theorem refutes both readings of Conjecture 8.8. A written proof counts hosts by multiplicity and recovers the resolution of Conjecture 8.7 by He and by Schubr. Enumeration checks every pattern of lengths one through six.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c58576fe7c69fec6b774c41c38946737cdd8f553/D5/S3/Combinatorics/Permutation/Cayley/MaximumAvoidanceRefutation.lean"
+}

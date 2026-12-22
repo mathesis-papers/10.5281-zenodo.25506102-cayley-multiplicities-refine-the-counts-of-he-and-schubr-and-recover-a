@@ -1,0 +1,9 @@
+m=1, patterns=1, hosts=3, profiles and maximal blocks agree
+m=2, patterns=3, hosts=13, profiles and maximal blocks agree
+m=3, patterns=13, hosts=75, profiles and maximal blocks agree
+1112 avoidance [1, 24, 137, 240, 120] 522 multiplicities at maximum 2 [4, 1, 0, 1, 0]
+1122 avoidance [1, 24, 135, 240, 120] 520 multiplicities at maximum 2 [4, 0, 2, 0, 0]
+1212 avoidance [1, 24, 135, 240, 120] 520 multiplicities at maximum 2 [2, 4, 0, 0, 0]
+m=4, patterns=75, hosts=541, profiles and maximal blocks agree
+m=5, patterns=541, hosts=4683, profiles and maximal blocks agree
+m=6, patterns=4683, hosts=47293, profiles and maximal blocks agree

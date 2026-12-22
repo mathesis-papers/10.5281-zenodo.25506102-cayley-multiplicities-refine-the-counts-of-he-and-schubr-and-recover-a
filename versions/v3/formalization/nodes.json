@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:cerbai-et-al-2026-cayley-maximum-avoidance:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c58576fe7c69fec6b774c41c38946737cdd8f553",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c58576fe7c69fec6b774c41c38946737cdd8f553/D5/S3/Combinatorics/Permutation/Cayley/MaximumAvoidanceRefutation.lean"
+      },
+      "lineage": "collected:cerbai-et-al-2026-cayley-maximum-avoidance:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cerbai-et-al-2026-cayley-maximum-avoidance",
+      "scope": "in_scope",
+      "statement": "Fix a Cayley pattern $p$ of length $m\\ge1$ and maximum $r$.\nA singleton is a letter occurring once in the entire word. For $j\\ge1$ let $C_j$ count\nconstant blocks of $j$ consecutive positions in $p$. Let $S_j$ count\nblocks of $j$ consecutive positions occupied by singletons whose values\nincrease by one at every step or decrease by one at every step,\ncounting each direction separately. Thus $C_1=m$ and $S_1=2s$, where\n$s$ counts singletons. Both counts vanish for $j>m$.\n\nLet $N_d(k)$ count Cayley hosts of length $m+1$ and maximum $k$ with\nexactly $d\\ge1$ occurrences of $p$. Only $k=r,r+1$ are possible.\nFor these maxima set $B_1(k)=k(m+1)$ and, for $j\\ge1$, set\n\\[\n B_{j+1}(r)=C_j,\\qquad B_{j+1}(r+1)=S_j.\n\\]\nThen $N_d(k)=B_d(k)-2B_{d+1}(k)+B_{d+2}(k)$.\nIn particular, for $j\\ge1$, $N_{j+1}(r)$ counts maximal constant\nblocks of length $j$ in $p$, and $N_{j+1}(r+1)$ counts maximal\nsingleton blocks of length $j$ with step $+1$ or $-1$, testing\nmaximality separately in each direction.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab",
+      "toolchain": null,
+      "version": 3,
+      "work": "cerbai-et-al-2026-cayley-maximum-avoidance"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:cerbai-et-al-2026-cayley-maximum-avoidance:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c58576fe7c69fec6b774c41c38946737cdd8f553",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c58576fe7c69fec6b774c41c38946737cdd8f553/D5/S3/Combinatorics/Permutation/Cayley/MaximumAvoidanceRefutation.lean"
+      },
+      "lineage": "collected:cerbai-et-al-2026-cayley-maximum-avoidance:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cerbai-et-al-2026-cayley-maximum-avoidance",
+      "scope": "in_scope",
+      "statement": "Let $p$ be a Cayley pattern of length $m\\ge1$, maximum $r$ and $s$\nletters occurring exactly once. Among length-$(m+1)$ Cayley words\ncontaining $p$, the counts at maxima $r$ and $r+1$ are respectively\n$r(m+1)-m$ and $(r+1)(m+1)-2s$. The total is\n\\[\n H(p)=2r(m+1)+1-2s.\n\\]\nFor patterns of equal length, increasing the maximum strictly increases\n$H$. Equal avoidance totals at length $m+1$ force equal maxima and\nequal singleton counts.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab",
+      "toolchain": null,
+      "version": 3,
+      "work": "cerbai-et-al-2026-cayley-maximum-avoidance"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:cerbai-et-al-2026-cayley-maximum-avoidance:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c58576fe7c69fec6b774c41c38946737cdd8f553",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c58576fe7c69fec6b774c41c38946737cdd8f553/D5/S3/Combinatorics/Permutation/Cayley/MaximumAvoidanceRefutation.lean"
+      },
+      "lineage": "collected:cerbai-et-al-2026-cayley-maximum-avoidance:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cerbai-et-al-2026-cayley-maximum-avoidance",
+      "scope": "in_scope",
+      "statement": "Conjecture~8.8 fails in both readings. The equal-maximum patterns\n$1122$ and $1112$ have respectively $135$ and $137$ avoiding Cayley\nwords of length five with maximum three, and $520$ and $522$ in total.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab",
+      "toolchain": null,
+      "version": 3,
+      "work": "cerbai-et-al-2026-cayley-maximum-avoidance"
+    }
+  ]
+}

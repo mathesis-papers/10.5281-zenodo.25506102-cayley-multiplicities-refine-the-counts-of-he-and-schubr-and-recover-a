@@ -1,0 +1,251 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Cayley pattern avoidance; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We refine the counts of He (4 December 2026, \cite{he}) and
+Schubr (9 December 2026, \cite[Theorem~2.1]{sch}) by counting blocks
+of deletions, recovering a counterexample to Conjecture~8.8 of Cerbai,
+Claesson, Ernst and Golab \cite[\S8, p.~296]{cceg}.
+At length five, $1122$ and $1112$ have $135$ and $137$ avoiders of
+maximum three, and $520$ and $522$ overall. For every nonempty pattern
+we count hosts one letter longer with exactly $d$ occurrences.
+The multiplicities above one record the lengths of maximal constant
+blocks and of runs of consecutive singleton ranks.
+\end{abstract}
+
+\section{The maximum comparison}
+A Cayley permutation is a word whose letters form $[k]=\{1,\ldots,k\}$.
+Packing replaces distinct letters by their increasing ranks.
+An occurrence of a Cayley pattern $p$ is a choice of strictly increasing
+positions whose subword packs to $p$. Write $A_{n,k}(p)$ for the
+number of avoiding Cayley words of length $n$ and maximum $k$,
+and $A_n(p)$ for their sum over $k$.
+
+For patterns of the same length \cite[p.~295]{cceg}, Conjecture~8.8 reads
+\emph{If $\max(p)\le\max(q)$, then $|\mathrm{Cay}_n(p)|\ge
+|\mathrm{Cay}_n(q)|$.} The display omits a length argument.
+We consider both totals and a common independently fixed maximum
+\cite[pp.~280, 293]{cceg}. Either comparison would force equality for
+patterns with equal maxima, by symmetry.
+
+An occurrence of $1112$ in a five-letter host of maximum three leaves
+one position unused. In $11123$ and $11132$ either of the last two
+positions can be omitted. For $1122$ the omitted position must be the
+unique singleton. To count all such repetitions, we extend the
+adjacent-deletion argument of He \cite{he} and Schubr
+\cite[Lemma~3.1 and \S4]{sch} to blocks of every length.
+For ordinary permutations Homberger \cite[Lemma~5, p.~3, and
+Corollary~8, p.~4]{hom} characterized equal deletions by runs of
+consecutive values and counted the $m^2+1$ permutation extensions
+of a permutation of length $m$.
+
+\section{Counting by the number of occurrences}
+\begin{theorem}\label{profile}
+Fix a Cayley pattern $p$ of length $m\ge1$ and maximum $r$.
+A singleton is a letter occurring once in the entire word. For $j\ge1$ let $C_j$ count
+constant blocks of $j$ consecutive positions in $p$. Let $S_j$ count
+blocks of $j$ consecutive positions occupied by singletons whose values
+increase by one at every step or decrease by one at every step,
+counting each direction separately. Thus $C_1=m$ and $S_1=2s$, where
+$s$ counts singletons. Both counts vanish for $j>m$.
+
+Let $N_d(k)$ count Cayley hosts of length $m+1$ and maximum $k$ with
+exactly $d\ge1$ occurrences of $p$. Only $k=r,r+1$ are possible.
+For these maxima set $B_1(k)=k(m+1)$ and, for $j\ge1$, set
+\[
+ B_{j+1}(r)=C_j,\qquad B_{j+1}(r+1)=S_j.
+\]
+Then $N_d(k)=B_d(k)-2B_{d+1}(k)+B_{d+2}(k)$.
+In particular, for $j\ge1$, $N_{j+1}(r)$ counts maximal constant
+blocks of length $j$ in $p$, and $N_{j+1}(r+1)$ counts maximal
+singleton blocks of length $j$ with step $+1$ or $-1$, testing
+maximality separately in each direction.
+\end{theorem}
+
+\begin{proof}
+Call a position successful if deleting it and packing gives $p$.
+Each occurrence corresponds to one success. Deletion loses at most one
+rank. A host with a marked success amounts to choosing a gap of $p$
+and a letter in $[k]$ to insert. For $k=r+1$ first raise all old
+letters at least as large as the chosen letter by one. This gives $B_1$.
+
+In each containing host $w$ the successes form an interval. For $k=r$
+two successful deletions give identical words before packing, so comparing
+the intervening letters forces a constant block between and including
+the two positions. Any position in this block works.
+
+For $k=r+1$ all successful positions carry singletons. Suppose $i<l$
+succeed, with $x=w_i<y=w_l$ (complement the ranks for the other order).
+Write $f_a(v)=v-\mathbf1_{v>a}$. Comparing the packed words gives
+\[
+ f_x(w_{t+1})=f_y(w_t)\quad(i\le t<l).
+\]
+Starting at $x$, the next letter must be $x+1$ since $x$ cannot recur.
+Inductively the letters rise by one until reaching $y$, which occurs
+only at $l$. Outside this interval $f_x$ and $f_y$ must agree on every
+letter, excluding all intermediate ranks. The block therefore consists
+of singletons. Removing any one packs the block to the same consecutive
+ranks and has the same effect outside.
+
+Now mark $j+1$ consecutive successes. At maximum $r$ contracting one
+letter gives a marked constant $j$-block in $p$, inverted by repeating
+its letter. At maximum $r+1$ it gives a marked directed singleton
+$j$-block. To invert, if the block uses ranks $a$ through $b$, raise
+all outside ranks above $b$ by one and replace the block by ranks $a$
+through $b+1$ in the marked direction. Every deletion in this enlarged
+block succeeds. For $j=1$ the two directions give distinct expansions.
+Marks need not be maximal, so the maps count overlapping blocks.
+
+Thus $B_h(k)$ counts marked blocks of $h$ successes. A host with $d$
+successes contributes $\max(d-h+1,0)$ blocks. Subtracting $B_{h+1}$
+from $B_h$ counts hosts with at least $h$ successes. A second difference
+gives the assertion.
+
+For the last claim, split $p$ into maximal constant blocks. For each
+step separately, split its singleton positions into maximal consecutive
+blocks with that step, including isolated positions. Each block of length
+$L$ contributes $\max(L-j+1,0)$ to the corresponding count $C_j$
+or $S_j$. Its second difference in $j$ is one at $j=L$ and zero elsewhere.
+\end{proof}
+
+\begin{corollary}[He and Schubr]\label{total}
+Let $p$ be a Cayley pattern of length $m\ge1$, maximum $r$ and $s$
+letters occurring exactly once. Among length-$(m+1)$ Cayley words
+containing $p$, the counts at maxima $r$ and $r+1$ are respectively
+$r(m+1)-m$ and $(r+1)(m+1)-2s$. The total is
+\[
+ H(p)=2r(m+1)+1-2s.
+\]
+For patterns of equal length, increasing the maximum strictly increases
+$H$. Equal avoidance totals at length $m+1$ force equal maxima and
+equal singleton counts.
+\end{corollary}
+\begin{proof}
+Take $B_1-B_2$ and add the two classes. A unit increase in $r$ adds
+$2(m+1)$ and the change in $2s$ has magnitude at most $2m$. Once $r$
+is known the formula fixes $s$.
+\end{proof}
+
+This recovers the resolution of Conjecture~8.7 \cite[p.~296]{cceg}
+by He \cite{he} and by Schubr \cite[Theorem~2.1 and Corollary~2.2]{sch}.
+Cayley-equivalent patterns of equal length have equal avoidance totals
+at every length, hence at $m+1$, so their maxima agree.
+
+\begin{corollary}\label{example}
+Conjecture~8.8 fails in both readings. The equal-maximum patterns
+$1122$ and $1112$ have respectively $135$ and $137$ avoiding Cayley
+words of length five with maximum three, and $520$ and $522$ in total.
+\end{corollary}
+\begin{proof}
+The patterns have $r=2$ and $s=0,1$ respectively. Of the
+$3^5-3\cdot2^5+3=150$ words onto $[3]$, they occur in $15$ and $13$.
+Both occur in six of the $30$ words onto $[2]$. The remaining maxima
+$1,4,5$ contribute $1,4\binom52 3!,5!$ avoiders respectively, since at
+maximum four one chooses a repeated letter and its two positions.
+\end{proof}
+
+The distribution distinguishes even patterns with the same $r$ and $s$.
+For $1122$ and $1212$, the respective constant block counts
+$(C_1,C_2,C_3)$ are $(4,2,0)$ and $(4,0,0)$. Theorem~\ref{profile}
+therefore gives $(N_1,N_2,N_3)=(4,0,2)$ and $(2,4,0)$ at maximum two.
+
+\section{Scope and earlier counts}
+With a strict premise $\max(p)<\max(q)$, Corollary~\ref{total} gives
+$A_{m+1}(p)>A_{m+1}(q)$. This leaves larger lengths undecided. For
+fixed host maximum $r=\max(p)$ the strict premise already fails to
+ensure the proposed comparison at length $m$. Only $p$ itself contains
+$p$ there, and no host contains $q$ \cite[p.~295]{cceg}. Conjectures
+8.5 and 8.6 concern stronger equivalences and do not follow here.
+
+Br\"and\'en and Mansour \cite[preprint, p.~5]{bm} give ordinary-word
+counts $67854$ and $67853$ for $1342$ and $1423$ over five letters at length seven.
+Choosing the support gives the ordinary count over $b$ letters as
+$\sum_k\binom bk A_{n,k}$ \cite[Lemma~8.2]{cceg}. Hence some fixed
+maximum distinguishes these patterns. For $1122$ and $1112$, the
+companion table to \cite[Appendix A, Table~1, ref.~16]{jm} gives
+$2915$ and $2935$ over five letters at length five. Subtracting
+$5+10\cdot24+5\cdot240+120=1565$ and dividing by $\binom53$ recovers
+the maximum-three counts of Corollary~\ref{example}.
+
+The posing paper's own data already contradict both readings of
+Conjecture~8.8. Each pair has equal maxima, yet
+$A_7(1423)=33710<33712=A_7(1342)$ \cite[p.~280]{cceg} for totals
+and $A_{9,5}(13442)=742943<742944=A_{9,5}(14233)$
+\cite[p.~295]{cceg} at fixed maximum.
+Song \cite[Corollary~8.5 and Remark~8.6, p.~19]{song}
+gives the totals in Corollary~\ref{example}. Schubr \cite[Remark~4.1]{sch}
+records the corresponding containment counts.
+
+\begingroup\raggedright
+\paragraph{Verification.}
+The Lean theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/c58576fe7c69fec6b774c41c38946737cdd8f553/D5/S3/Combinatorics/Permutation/Cayley/MaximumAvoidanceRefutation.lean#L237}{\texttt{MaximumAvoidanceRefutation.result}}
+(3 December 2026) negates the disjunction of the two weak comparisons.
+From the count vectors in \texttt{avoiders\_by\_rank},
+\texttt{witness\_rank\_three} and \texttt{witness\_unrestricted}
+give the two inequalities in Corollary~\ref{example}.
+Theorem~\ref{profile} and Corollary~\ref{total} have written proofs.
+Enumeration checks all profiles through pattern length six.\par
+\endgroup
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\raggedright
+\bibitem{bm} P. Br\"and\'en and T. Mansour,
+\emph{Finite automata and pattern avoidance in words},
+\href{https://doi.org/10.1016/j.jcta.2004.10.007}{J. Combin. Theory Ser. A \textbf{110}(1) (2005), 127--145}.
+\href{https://arxiv.org/abs/math/0309269v1}{arXiv:math/0309269v1}.
+\bibitem{cceg} G. Cerbai, A. Claesson, D. C. Ernst and H. Golab,
+\emph{Pattern-avoiding Cayley permutations via combinatorial species},
+\href{https://ajc.maths.uq.edu.au/download/94/ajc_v94_p267.pdf}{Australas. J. Combin. \textbf{94}(2) (2026), 267--299}.
+\href{https://arxiv.org/abs/2407.19583v1}{arXiv:2407.19583v1}.
+\bibitem{he} Z. He, \emph{Unrefined Cayley equivalence determines
+the maximum and the number of singleton ranks},
+\href{https://zenodo.org/records/24808707}{Zenodo 24808707},
+4 December 2026 (retained description).
+\href{https://doi.org/10.5281/zenodo.24808706}{Concept DOI:10.5281/zenodo.24808706}.
+\bibitem{hom} C. Homberger, \emph{Counting Fixed-Length Permutation Patterns}
+(2012). \href{https://arxiv.org/abs/1211.7117v1}{arXiv:1211.7117v1}.
+\bibitem{jm} V. Jel\'inek and T. Mansour,
+\emph{Wilf-equivalence on $k$-ary words, compositions, and parking functions},
+Electron. J. Combin. \textbf{16}(1) (2009), R58.
+\href{https://doi.org/10.37236/147}{DOI:10.37236/147},
+\href{https://math.haifa.ac.il/toufik/enumerative/tablewords456.html}{companion table}.
+\bibitem{sch} S. Schubr, \emph{Cayley-equivalent patterns have equal
+maxima: an exact insertion count}, 9 December 2026.
+\href{https://doi.org/10.5281/zenodo.25032797}{DOI:10.5281/zenodo.25032797}.
+\bibitem{song} S. Song, \emph{Length-four pattern avoidance in Cayley
+permutations via combinatorial species} (2026).
+\href{https://arxiv.org/abs/2612.04388v1}{arXiv:2612.04388v1}.
+\end{thebibliography}
+\endgroup
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
