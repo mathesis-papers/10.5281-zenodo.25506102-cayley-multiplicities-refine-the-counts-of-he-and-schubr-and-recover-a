@@ -5,13 +5,15 @@
 Counting blocks of deletions refines the counts of He and Schubr and recovers a counterexample to Cerbai, Claesson, Ernst and Golab’s Conjecture 8.8 (§8, p. 296). At length five, 1122 and 1112 have 135 and 137 avoiders of maximum three and 520 and 522 overall. Constant blocks and consecutive singleton ranks determine the exact occurrence distribution in hosts one letter longer than any nonempty pattern.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25506103](https://doi.org/10.5281/zenodo.25506103)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25506102](https://doi.org/10.5281/zenodo.25506102)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [cerbai-et-al-2026-cayley-maximum-avoidance](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cerbai-et-al-2026-cayley-maximum-avoidance?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cerbai-et-al-2026-cayley-maximum-avoidance?version=3
+Haobo Ma, Wenlin Zhang (2026). Cayley multiplicities refine the counts of He and Schubr and recover a counterexample to Conjecture 8.8 of Cerbai, Claesson, Ernst and Golab. Mathesis, version 3. https://doi.org/10.5281/zenodo.25506103
 
 ## Statement progress
 
